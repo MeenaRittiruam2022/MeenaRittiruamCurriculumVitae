@@ -1,5 +1,5 @@
 # MeenaRittiruamCurriculumVitae
-version 15Jul2026
+version 26Dec2026
 
 <b> Meena Rittiruam, Ph.D. </b>
 
