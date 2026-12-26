@@ -48,7 +48,7 @@ Scholarship: The Royal Golden Jubilee (RGJ) Ph.D. Program (Grant No. PHD/0195/25
 <b> 2027: </b>
 1. Pisit Khamloet, Potipak Tantitumrongwut, Sirapat Tiwtusthada, Annop Ektarawong, Björn Alling, Tinnakorn Saelee, Piyasan Praserthdam, Meena Rittiruam*, Supareak Praserthdam*, Active-site ensembles govern formate selectivity on Cu–Pt–Sn–Zn high-entropy alloy catalysts during CO2 reduction, Chemical Engineering Journal, 2027, 551, 185248. (Tier1) https://doi.org/10.1016/j.cej.2026.185248
 2. Riri Jonuarti, Maulana Reizqy Anughrah, Anjar Anggraini Harumningtyas, Meena Rittiruam, Wilson Agerico Diño, Linking atomic-scale radical activation on CuO and Fe2O3 to composition-dependent photocatalytic methylene blue degradation: a combined DFT and experimental approach, Applied Surface Science, 2027, 761, 169298. (Tier1) https://doi.org/10.1016/j.apsusc.2026.169298
-3. Meena Rittiruam*, Siti Zulaehah, Riri Jonuarti, First-Principles Study of Transition-Metal-Decorated Biphenylene for Seawater Splitting, International Journal of Hydrogen Energy, 2027, 302, 159430 https://doi.org/10.1016/j.ijhydene.2026.159430
+3. Meena Rittiruam*, Siti Zulaehah, Riri Jonuarti, First-Principles Study of Transition-Metal-Decorated Biphenylene for Seawater Splitting, International Journal of Hydrogen Energy, 2027, 302, 159430. (Tier1) https://doi.org/10.1016/j.ijhydene.2026.159430
 
 <b> 2026: </b>
 1.	Meena Rittiruam*, Riri Jonuarti, Siti Zulaehah, Chloride-induced descriptor shift in the oxygen evolution reaction on metal-doped cobalt phosphides: A first-principles study, Advanced Theory and Simulations, 2026, 9(8), e70498. (Q1)  https://doi.org/10.1002/adts.70498
