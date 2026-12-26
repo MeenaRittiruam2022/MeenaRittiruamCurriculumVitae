@@ -47,6 +47,7 @@ Scholarship: The Royal Golden Jubilee (RGJ) Ph.D. Program (Grant No. PHD/0195/25
 •	DFT post-process: BoltzTraP, BoltzTraP2, Phonopy, Phono3py, GIBBs, CPLAP
 
 <b> PUBLICATIONS </b> (SCOPUS)
+
 <b> 2027: </b>
 1. Pisit Khamloet, Potipak Tantitumrongwut, Sirapat Tiwtusthada, Annop Ektarawong, Björn Alling, Tinnakorn Saelee, Piyasan Praserthdam, Meena Rittiruam*, Supareak Praserthdam*, Active-site ensembles govern formate selectivity on Cu–Pt–Sn–Zn high-entropy alloy catalysts during CO2 reduction, Chemical Engineering Journal, 2027, 551, 185248. (Tier1) https://doi.org/10.1016/j.cej.2026.185248
 2. Riri Jonuarti, Maulana Reizqy Anughrah, Anjar Anggraini Harumningtyas, Meena Rittiruam, Wilson Agerico Diño, Linking atomic-scale radical activation on CuO and Fe2O3 to composition-dependent photocatalytic methylene blue degradation: a combined DFT and experimental approach, Applied Surface Science, 2027, 761, 169298. (Tier1) https://doi.org/10.1016/j.apsusc.2026.169298
