@@ -30,7 +30,9 @@ Scholarship: The Royal Golden Jubilee (RGJ) Ph.D. Program (Grant No. PHD/0195/25
 
 <b> Work Experience </b>
 
-<b> 2024 – present	</b>	Lecturer at Futuristic Science Research Center (FSRC), School of Science, Walailak University, Thailand
+<b> 5 January 2026 – Present	</b>	Assistant Professor at Futuristic Science Research Center (FSRC), School of Science, Walailak University, Thailand
+
+<b> 2024 – 2026	</b>	Lecturer at Futuristic Science Research Center (FSRC), School of Science, Walailak University, Thailand
 
 <b> 2019 – 2024 </b> Research Project Manager, High-Performance Computing Research Unit (CECC-HCU), Center of Excellence on Catalysis and Catalytic Reaction Engineering (CECC), Chulalongkorn University, Bangkok, Thailand
 
